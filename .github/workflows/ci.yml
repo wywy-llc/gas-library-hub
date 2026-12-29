@@ -6,7 +6,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     env:
       DATABASE_URL: postgresql://postgres:postgres@localhost:5432/gas_library_hub_test_db
