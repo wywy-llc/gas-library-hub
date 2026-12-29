@@ -22,6 +22,8 @@ export default defineConfig(({ mode }) => {
           test: {
             name: 'client',
             environment: 'jsdom',
+            // 最初の test が page 全体の変換を待ち、CI では既定の 5 秒を超えることがある
+            testTimeout: 20000,
             clearMocks: true,
             include: ['test/unit/**/*.svelte.{test,spec}.{js,ts}'],
             setupFiles: ['./vitest-setup-client.ts'],
